@@ -2,5 +2,5 @@
 #include "Algorythem.h"
 class SelectionSort : public Algorythem {
 public:
-  void sort() override;
+  std::string sort(std::string) const override;
 };

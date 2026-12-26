@@ -1,15 +1,16 @@
 #include "InsersionSort.h"
 #include <string>
 
-void InsersionSort::sort() {
-  for (std::size_t firstUnsortedI = 1; firstUnsortedI < this->data_.length();
+std::string InsersionSort::sort(std::string data) const {
+  for (std::size_t firstUnsortedI = 1; firstUnsortedI < data.length();
        firstUnsortedI++) {
     for (std::size_t curentCompareI = firstUnsortedI; curentCompareI >= 1;
          curentCompareI--) {
-      if (this->data_[curentCompareI] >= this->data_[curentCompareI - 1]) {
+      if (data[curentCompareI] >= data[curentCompareI - 1]) {
         break;
       }
-      std::swap(this->data_[curentCompareI], this->data_[curentCompareI - 1]);
+      std::swap(data[curentCompareI], data[curentCompareI - 1]);
     }
   }
+  return data;
 };

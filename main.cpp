@@ -1,8 +1,10 @@
 #include "InsersionSort.h"
 #include <iostream>
+#include <string>
+
 int main() {
   std::cout << "A Test sorting Programm" << std::endl;
+  std::string data = "231529283910";
   InsersionSort algo;
-  algo.sort();
-  std::cout << algo.getData() << std::endl;
+  std::cout << algo.sort(data) << std::endl;
 }
