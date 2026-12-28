@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 set -e
 CXXFLAGS='-c -std=c++23 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -Wnon-virtual-dtor'
-g++ $CXXFLAGS *.cpp
-g++ -std=c++23 *.o -o main
+g++ $CXXFLAGS algorythems/*.cpp
+g++ -std=c++23 algorythems/*.o -o main
 
